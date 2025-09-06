@@ -1,0 +1,7 @@
+configuration {
+	modi: "drun,run,window";
+	terminal: "ghostty";
+	show-icons:  false;
+}
+
+@theme "tokyo"
